@@ -556,6 +556,32 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "ushop-euro",
+    "title": "Champion Spirit",
+    "category": "U-Shop × Clear Men · Rexona · AXE — Euro campaign page",
+    "discipline": "UX/UI, Web design",
+    "role": "UI/UX design",
+    "team": "Unilever U-Shop",
+    "launch": "Euro 2020 campaign",
+    "recognition": [],
+    "url": "",
+    "desc": "A campaign landing page for Unilever's U-Shop during Euro 2020, bringing Clear Men, Rexona Men and AXE together under one football promotion.",
+    "about": "\"Bật khí chất của nhà vô địch\" (unleash the champion in you) was U-Shop's Euro 2020 promotion for Clear Men, Rexona Men and AXE, fronted by Cristiano Ronaldo and Mason Mount. The page opens on a stadium hero with both players and the three products on ice, then runs through a limited-time deal section (discount codes, combo gifts like a branded helmet and 30Shine vouchers, and a U-Shop order voucher), brand panels for each product line, year-round style deals, and a prediction challenge with prizes worth up to 300 million VND, ending with a five-step guide to enter. The look matches the campaign key visual: deep navy, electric blue glows, chrome headlines, shattered ice and red price tags, designed for both desktop and mobile.",
+    "palette": [
+      "#1EA0FF",
+      "#0B2D6E",
+      "#E31E24"
+    ],
+    "image": "images/ushop-euro/cover.webp",
+    "gallery": [
+      "images/ushop-euro/mockup-hero.webp",
+      "images/ushop-euro/fullpage-home.webp",
+      "images/ushop-euro/mockup-phones.webp",
+      "images/ushop-euro/mockup-pages.webp",
+      "images/ushop-euro/mockup-products.webp"
+    ]
+  },
+  {
     "slug": "ke-hoi-sinh",
     "title": "Reawakened Man",
     "category": "Kẻ Hồi Sinh — Korean action",
