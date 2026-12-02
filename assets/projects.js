@@ -503,6 +503,34 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "yen-lam",
+    "title": "Yen Lam",
+    "category": "Yến Lâm — veneer & laminate website",
+    "discipline": "UX/UI, Web design",
+    "role": "UI/UX design",
+    "team": "Yen Lam Co., Ltd",
+    "launch": "Company website",
+    "recognition": [],
+    "url": "",
+    "desc": "A website for Yến Lâm, a Vietnamese supplier of veneer and laminate for interior design, from the homepage to the product detail page.",
+    "about": "Yến Lâm is a Ho Chi Minh City supplier of veneer and laminate, and the official Vietnam distributor of Formica's Perform laminate. The site speaks to interior designers and contractors. The homepage opens on a full-screen interior with an outlined YEN LAM wordmark, then moves through the three product lines (Veneer, Laminate and supporting products), best sellers, the brand story, hotel and resort projects that used Yến Lâm materials, an invitation to showcase your own project, and an Instagram feed. Inner pages cover the company story and values, a project gallery with a submit-your-project form, and a product page with specs, a sample request button and the projects that used it. The style is calm and editorial: an elegant serif for headings, lots of white space, warm wood photography and the logo's orange and green as accents.",
+    "palette": [
+      "#E36A1A",
+      "#22A43A",
+      "#FBF5EF"
+    ],
+    "image": "images/yen-lam/cover.webp",
+    "gallery": [
+      "images/yen-lam/mockup-hero.webp",
+      "images/yen-lam/fullpage-home.webp",
+      "images/yen-lam/fullpage-about.webp",
+      "images/yen-lam/mockup-pages.webp",
+      "images/yen-lam/fullpage-projects.webp",
+      "images/yen-lam/fullpage-product.webp",
+      "images/yen-lam/mockup-products.webp"
+    ]
+  },
+  {
     "slug": "ke-hoi-sinh",
     "title": "Reawakened Man",
     "category": "Kẻ Hồi Sinh — Korean action",
