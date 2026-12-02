@@ -282,6 +282,56 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "optimai",
+    "title": "OptimAI Network",
+    "category": "AI & DePIN — social content",
+    "discipline": "Social Media, Graphic Design, Motion",
+    "role": "Social content · Key visuals · Motion",
+    "team": "OptimAI Network",
+    "launch": "2026",
+    "recognition": [],
+    "url": "",
+    "desc": "A year of daily X content for a decentralized AI network: key visuals, explainers, milestones and motion.",
+    "about": "OptimAI Network is a decentralized AI and data network where people run nodes on their own devices to power AI agents. I designed its social presence on X: a steady stream of key visuals, explainer threads, infographics, product launches for OptimAI Search and the Edge Node, milestone posts as the network grew past one and then two million nodes, seasonal posts with the brand's frog mascot, and short motion pieces and teasers. Everything sits in one system: deep black, electric lime, glassy 3D forms built from the OptimAI mark, and clean editorial type, so each post reads as OptimAI at a glance in a fast feed.",
+    "palette": [
+      "#0A0A0A",
+      "#A6F23B",
+      "#E9FFD0"
+    ],
+    "image": "images/optimai/cover.webp",
+    "gallery": [
+      "images/optimai/teaser.mp4",
+      "images/optimai/post-01.webp",
+      "images/optimai/post-02.webp",
+      "images/optimai/post-03.webp",
+      "images/optimai/post-04.webp",
+      "images/optimai/post-05.webp",
+      "images/optimai/post-06.webp",
+      "images/optimai/post-07.webp",
+      "images/optimai/post-08.webp",
+      "images/optimai/post-09.webp",
+      "images/optimai/post-10.webp",
+      "images/optimai/post-11.webp",
+      "images/optimai/post-12.webp",
+      "images/optimai/post-13.webp",
+      "images/optimai/showreel.mp4",
+      "images/optimai/post-14.webp",
+      "images/optimai/post-15.webp",
+      "images/optimai/post-16.webp",
+      "images/optimai/post-17.webp",
+      "images/optimai/post-18.webp",
+      "images/optimai/post-19.webp",
+      "images/optimai/post-20.webp",
+      "images/optimai/post-21.webp",
+      "images/optimai/post-22.webp",
+      "images/optimai/post-23.webp",
+      "images/optimai/post-24.webp",
+      "images/optimai/post-25.webp",
+      "images/optimai/post-26.webp",
+      "images/optimai/post-27.webp"
+    ]
+  },
+  {
     "slug": "ke-hoi-sinh",
     "title": "Reawakened Man",
     "category": "Kẻ Hồi Sinh — Korean action",
@@ -559,38 +609,9 @@ window.PROJECTS = [
     ]
   },
   {
-    "slug": "lumen-banking",
-    "title": "Lumen Banking",
-    "category": "Fintech — mobile app",
-    "discipline": "UX/UI",
-    "role": "Product Design",
-    "team": "Lumen in-house",
-    "launch": "Aug 2026",
-    "recognition": [
-      "Awwwards Honorable Mention (sample)",
-      "Behance Featured (sample)"
-    ],
-    "url": "https://example.com",
-    "desc": "A calmer mobile bank for first-time savers, built around one daily balance and goal-based pockets.",
-    "about": "A calmer mobile bank for first-time savers, built around one daily balance and goal-based pockets. Write two or three sentences here about the brief, your role and the result.",
-    "palette": [
-      "#2B3A67",
-      "#5B6CFF",
-      "#E8EAFF"
-    ],
-    "image": "images/lumen-banking-cover-01.webp",
-    "gallery": [
-      "images/project-01.svg",
-      "images/project-02.svg",
-      "images/tall-02.svg",
-      "images/project-03.svg",
-      "images/project-06.svg"
-    ]
-  },
-  {
     "slug": "dream-project-season-2",
     "title": "Dream Project Season 2",
-    "category": "Food & Beverage — identity",
+    "category": "Sports drink — social campaign",
     "discipline": "Graphic",
     "role": "Social Media",
     "team": "Pocari Sweat",
@@ -598,7 +619,7 @@ window.PROJECTS = [
     "recognition": [],
     "url": "",
     "desc": "Make a social post, invitation, banner, footage video",
-    "about": "Identity, packaging and signage for a coffee roaster rooted in old Saigon shopfront lettering. Write two or three sentences here about the brief, your role and the result.",
+    "about": "Dream Project Season 2 is Pocari Sweat's youth football programme in Vietnam. I designed the campaign's social content: announcement and recruitment posts, invitations, banners for the event days and short footage edits, keeping the brand's blue-and-white Pocari look across every format.",
     "palette": [
       "#041667",
       "#02aaf4",
