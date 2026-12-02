@@ -608,6 +608,31 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "beetle-bot",
+    "title": "Beetle Bot GenZ",
+    "category": "AIOZ — delivery robot landing page",
+    "discipline": "UX/UI, Web design",
+    "role": "UI/UX design",
+    "team": "AIOZ",
+    "launch": "Product website",
+    "recognition": [],
+    "url": "",
+    "desc": "A landing page for Beetle Bot GenZ, AIOZ's last-mile delivery robot, in light and dark versions.",
+    "about": "Beetle Bot GenZ is a delivery robot built by the AIOZ team for campuses, offices and hospitals, and it won first prize in its category at a Vietnamese startup competition covered by Thanh Niên. The landing page introduces the robot with a large product render and a bold headline, then walks through the mission, a product video, the AI features (self navigation, obstacle avoidance, face recognition, auto delivery, manual control, advertising), the remote control app, future models, the team, press references and a contact form. The style is clean and product-led: lots of white space, oversized geometric type, and a signature yellow that sweeps behind the robot. The file explores several hero robots and a full dark version of the page.",
+    "palette": [
+      "#FDB913",
+      "#111111",
+      "#F2F2F2"
+    ],
+    "image": "images/beetle-bot/cover.webp",
+    "gallery": [
+      "images/beetle-bot/mockup-hero.webp",
+      "images/beetle-bot/fullpage-home.webp",
+      "images/beetle-bot/mockup-pages.webp",
+      "images/beetle-bot/mockup-products.webp"
+    ]
+  },
+  {
     "slug": "ke-hoi-sinh",
     "title": "Reawakened Man",
     "category": "Kẻ Hồi Sinh — Korean action",
