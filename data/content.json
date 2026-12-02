@@ -421,6 +421,75 @@
       ]
     },
     {
+      "slug": "knorr-tet",
+      "title": "Knorr Tết",
+      "category": "Tinh tuý vị xuân — Tết recipe microsite",
+      "discipline": "UX/UI, Web design",
+      "role": "UI/UX design",
+      "team": "Knorr Vietnam",
+      "launch": "Tết campaign",
+      "recognition": [],
+      "url": "",
+      "desc": "A Tết campaign microsite for Knorr where families find traditional dishes, build their own Tết tray and save a shopping list.",
+      "about": "\"Tinh tuý vị xuân, ấm nồng bếp mẹ\" is Knorr's Tết campaign about the dishes that make the New Year feel like home. The microsite turns it into something people can use while they plan the holiday: a campaign film up top, a recipe library of soups, braised dishes and snacks from all three regions that can be filtered by type, style and number of people, ready-made Tết trays like the \"Tân Niên An Yên\" combo, a tray builder, and a personal list that collects every dish so the ingredients can be saved or bought in one go. The look is deep Knorr green with an embossed pattern, cream paper, gold lettering and apricot and peach blossoms, with tall rounded recipe cards set like polaroids. I designed the desktop flow and a matching mobile version.",
+      "palette": [
+        "#0F6B1E",
+        "#F6E9B2",
+        "#E2B23A"
+      ],
+      "image": "images/knorr-tet/cover.webp",
+      "gallery": [
+        "images/knorr-tet/mockup-hero.webp",
+        "images/knorr-tet/page-home.webp",
+        "images/knorr-tet/page-video.webp",
+        "images/knorr-tet/page-recipes.webp",
+        "images/knorr-tet/mockup-phones.webp",
+        "images/knorr-tet/page-combo-title.webp",
+        "images/knorr-tet/page-combo.webp",
+        "images/knorr-tet/page-dishes.webp",
+        "images/knorr-tet/mockup-pages.webp",
+        "images/knorr-tet/page-trays.webp",
+        "images/knorr-tet/page-mylist.webp",
+        "images/knorr-tet/page-detail.webp",
+        "images/knorr-tet/page-popup.webp",
+        "images/knorr-tet/mockup-products.webp"
+      ]
+    },
+    {
+      "slug": "kidsloop",
+      "title": "Kidsloop for Schools",
+      "category": "Kidsloop — school partnership landing page",
+      "discipline": "UX/UI, Web design",
+      "role": "UI/UX design",
+      "team": "Kidsloop Vietnam",
+      "launch": "Landing page",
+      "recognition": [],
+      "url": "",
+      "desc": "A bright landing page that invites kindergartens and primary schools to go digital with Kidsloop, from the offer to the pricing table.",
+      "about": "Kidsloop is an education platform for kindergarten and primary schools. This landing page sells its school programme, \"Kidsloop đồng hành tái thiết & kiến tạo 200 trường\", to school owners. It opens on the shift from a chalkboard to an interactive screen, then gets straight to the offer (savings of up to 8 billion đồng and a free month), the four benefits for school owners, partners like Intel and Samsung, and a sign-up form. A separate pricing page compares three plans across platform features, accounts and content. The style is sky blue with soft clouds, rounded white cards, chunky yellow buttons and Kidsloop's 3D characters, and every page has a mobile and iPad version.",
+      "palette": [
+        "#BFE5FB",
+        "#4A90D9",
+        "#FFC52E"
+      ],
+      "image": "images/kidsloop/cover.webp",
+      "gallery": [
+        "images/kidsloop/mockup-hero.webp",
+        "images/kidsloop/page-home.webp",
+        "images/kidsloop/page-offer.webp",
+        "images/kidsloop/page-benefits.webp",
+        "images/kidsloop/mockup-phones.webp",
+        "images/kidsloop/page-partners.webp",
+        "images/kidsloop/page-form.webp",
+        "images/kidsloop/page-footer.webp",
+        "images/kidsloop/mockup-pages.webp",
+        "images/kidsloop/page-pricing.webp",
+        "images/kidsloop/page-pricing2.webp",
+        "images/kidsloop/page-pricing3.webp",
+        "images/kidsloop/mockup-products.webp"
+      ]
+    },
+    {
       "slug": "ke-hoi-sinh",
       "title": "Reawakened Man",
       "category": "Kẻ Hồi Sinh — Korean action",
