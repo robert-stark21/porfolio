@@ -14,6 +14,7 @@
   const reduce = !!window.CALM;
   // project galleries can hold short videos (mp4/webm): they loop muted on the page, with a .jpg of the same name as the still
   const isVid = src => /\.(mp4|webm|mov)$/i.test(src || "");
+  const isLong = src => /fullpage/i.test(src || ""); // stitched full-page screenshots shown at full width
   const vidPoster = src => src.replace(/\.(mp4|webm|mov)$/i, ".jpg");
 
   // cubic-bezier easing for GSAP (no plugin needed)
@@ -360,7 +361,7 @@
         <div class="proj__media" data-media>
           ${p.gallery.map((src, k) => isVid(src)
             ? `<button type="button" class="shot shot--video" id="shot-${k}" data-zoom="${k}" aria-label="Play video ${k + 1} with sound"><video src="${src}" poster="${vidPoster(src)}" muted loop playsinline autoplay preload="metadata" width="1280" height="536"></video><span class="shot__play" aria-hidden="true">▶ Play with sound</span></button>`
-            : `<button type="button" class="shot" id="shot-${k}" data-zoom="${k}" aria-label="Enlarge image ${k + 1}"><img src="${src}" alt="${esc(p.title)}, image ${k + 1}" width="1600" height="1000"></button>`).join("")}
+            : `<button type="button" class="shot${isLong(src) ? " shot--long" : ""}" id="shot-${k}" data-zoom="${k}" aria-label="Enlarge image ${k + 1}"><img src="${src}" alt="${esc(p.title)}, image ${k + 1}" width="1600" height="1000"></button>`).join("")}
         </div>
         <h1 class="proj__title${p.title.length > 22 ? " proj__title--long" : ""}" id="projTitle" data-in><span>${esc(words.slice(0, half).join(" "))}</span>${words.length > 1 ? ` <span>${esc(words.slice(half).join(" "))}</span>` : ""}</h1>
 
@@ -705,6 +706,9 @@
     lbIdx = (i + lbList.length) % lbList.length;
     const it = lbList[lbIdx];
     const put = () => {
+      lbMedia.classList.toggle("lightbox__media--long", !isVid(it.image) && isLong(it.image));
+      lbMedia.setAttribute("data-lenis-prevent", "");
+      lbMedia.scrollTop = 0;
       lbMedia.innerHTML = `${isVid(it.image) ? `<video src="${it.image}" controls autoplay playsinline></video>` : `<img src="${it.image}" alt="${esc(it.title)}">`}<figcaption>${esc(it.title)} · ${pad(lbIdx + 1)}/${pad(lbList.length)}</figcaption>`;
       if (fly && !reduce) // project images arrive like a card thrown onto the table
         g.fromTo(lbMedia, { opacity: 1, filter: "blur(0px)", scale: 1, y: innerHeight * 1.2, rotation: -38 }, { y: 0, rotation: 0, duration: 1, ease: "power4.out" });

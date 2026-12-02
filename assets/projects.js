@@ -385,15 +385,9 @@ window.PROJECTS = [
     "image": "images/pregnavie/cover.webp",
     "gallery": [
       "images/pregnavie/mockup-hero.webp",
-      "images/pregnavie/page-home.webp",
-      "images/pregnavie/page-product.webp",
+      "images/pregnavie/fullpage-home.webp",
       "images/pregnavie/mockup-phones.webp",
-      "images/pregnavie/page-journey.webp",
-      "images/pregnavie/page-months.webp",
       "images/pregnavie/mockup-pages.webp",
-      "images/pregnavie/page-qr.webp",
-      "images/pregnavie/page-faq.webp",
-      "images/pregnavie/page-footer.webp",
       "images/pregnavie/mockup-products.webp"
     ]
   },
@@ -417,12 +411,9 @@ window.PROJECTS = [
     "image": "images/medicorz/cover.webp",
     "gallery": [
       "images/medicorz/mockup-hero.webp",
-      "images/medicorz/page-home.webp",
-      "images/medicorz/page-sectors.webp",
+      "images/medicorz/fullpage-home.webp",
       "images/medicorz/mockup-phones.webp",
-      "images/medicorz/page-join.webp",
-      "images/medicorz/page-contact.webp",
-      "images/medicorz/page-contact2.webp",
+      "images/medicorz/fullpage-contact.webp",
       "images/medicorz/mockup-pages.webp"
     ]
   },
@@ -446,17 +437,13 @@ window.PROJECTS = [
     "image": "images/knorr-tet/cover.webp",
     "gallery": [
       "images/knorr-tet/mockup-hero.webp",
-      "images/knorr-tet/page-home.webp",
-      "images/knorr-tet/page-video.webp",
-      "images/knorr-tet/page-recipes.webp",
+      "images/knorr-tet/fullpage-home.webp",
       "images/knorr-tet/mockup-phones.webp",
-      "images/knorr-tet/page-combo-title.webp",
-      "images/knorr-tet/page-combo.webp",
-      "images/knorr-tet/page-dishes.webp",
+      "images/knorr-tet/fullpage-mon-tet.webp",
+      "images/knorr-tet/fullpage-mam-tet.webp",
       "images/knorr-tet/mockup-pages.webp",
-      "images/knorr-tet/page-trays.webp",
-      "images/knorr-tet/page-mylist.webp",
-      "images/knorr-tet/page-detail.webp",
+      "images/knorr-tet/fullpage-danh-sach.webp",
+      "images/knorr-tet/fullpage-chi-tiet.webp",
       "images/knorr-tet/page-popup.webp",
       "images/knorr-tet/mockup-products.webp"
     ]
@@ -481,17 +468,10 @@ window.PROJECTS = [
     "image": "images/kidsloop/cover.webp",
     "gallery": [
       "images/kidsloop/mockup-hero.webp",
-      "images/kidsloop/page-home.webp",
-      "images/kidsloop/page-offer.webp",
-      "images/kidsloop/page-benefits.webp",
+      "images/kidsloop/fullpage-home.webp",
       "images/kidsloop/mockup-phones.webp",
-      "images/kidsloop/page-partners.webp",
-      "images/kidsloop/page-form.webp",
-      "images/kidsloop/page-footer.webp",
+      "images/kidsloop/fullpage-pricing.webp",
       "images/kidsloop/mockup-pages.webp",
-      "images/kidsloop/page-pricing.webp",
-      "images/kidsloop/page-pricing2.webp",
-      "images/kidsloop/page-pricing3.webp",
       "images/kidsloop/mockup-products.webp"
     ]
   },
