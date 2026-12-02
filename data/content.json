@@ -576,6 +576,32 @@
       ]
     },
     {
+      "slug": "ps-sach-khuan",
+      "title": "P/S Clean Combo",
+      "category": "P/S — Combo sạch khuẩn promotion page",
+      "discipline": "UX/UI, Web design",
+      "role": "UI/UX design",
+      "team": "Unilever U-Shop",
+      "launch": "Summer promotion",
+      "recognition": [],
+      "url": "",
+      "desc": "A promotion landing page for P/S oral care on Unilever's U-Shop, selling antibacterial combos of mouthwash, toothpaste and toothbrushes.",
+      "about": "\"Giữ miệng sạch khuẩn, giữ mình sạch khỏe\" (keep your mouth germ-free, keep yourself healthy) pushed P/S's new Active Defense mouthwash and its 99.9% antibacterial claim through bundle deals. The page leads with the product family behind a red antibacterial shield, a 100K voucher and up to 27% off, then explains the offers, a free glass and straw gift for four combos, and four combo cards (Antibacterial, Green Tea, Family and Special) with sale prices and buy buttons, closing on the mouthwash range. The style is fresh and clinical: airy white and ice-blue backgrounds with water bubbles, P/S red for prices and calls to action, and teal and green frames that echo each product. It was designed for desktop and mobile.",
+      "palette": [
+        "#E8333A",
+        "#2F7FC8",
+        "#2BB5A0"
+      ],
+      "image": "images/ps-sach-khuan/cover.webp",
+      "gallery": [
+        "images/ps-sach-khuan/mockup-hero.webp",
+        "images/ps-sach-khuan/fullpage-home.webp",
+        "images/ps-sach-khuan/mockup-phones.webp",
+        "images/ps-sach-khuan/mockup-pages.webp",
+        "images/ps-sach-khuan/mockup-products.webp"
+      ]
+    },
+    {
       "slug": "ke-hoi-sinh",
       "title": "Reawakened Man",
       "category": "Kẻ Hồi Sinh — Korean action",
