@@ -525,6 +525,31 @@
       ]
     },
     {
+      "slug": "kingwork",
+      "title": "KingWork",
+      "category": "KingWork — HRM Cloud Work+ landing page",
+      "discipline": "UX/UI, Web design",
+      "role": "UI/UX design",
+      "team": "KingWork",
+      "launch": "Product landing page",
+      "recognition": [],
+      "url": "",
+      "desc": "A landing page for KingWork HRM Cloud Work+, a cloud HR platform for Vietnamese businesses, built on a small design system.",
+      "about": "KingWork HRM Cloud Work+ brings employee records, timekeeping, payroll, leave and expense reports into one cloud platform for Vietnamese businesses. The landing page opens with the promise of managing a business in the 4.0 era, then lays out the five core features as icon cards, the benefits (simple to use, secure, cost-effective), client logos, a pricing calculator with a headcount slider, and a 30-day free trial form beside a help center. The look is clean and confident: bright KingWork blue on white, rounded diamond photo frames, line icons and generous spacing. The page was designed alongside a guideline covering colours, type and components.",
+      "palette": [
+        "#0A84F0",
+        "#1F3BD6",
+        "#001E4D"
+      ],
+      "image": "images/kingwork/cover.webp",
+      "gallery": [
+        "images/kingwork/mockup-hero.webp",
+        "images/kingwork/fullpage-home.webp",
+        "images/kingwork/mockup-pages.webp",
+        "images/kingwork/mockup-products.webp"
+      ]
+    },
+    {
       "slug": "ke-hoi-sinh",
       "title": "Reawakened Man",
       "category": "Kẻ Hồi Sinh — Korean action",
