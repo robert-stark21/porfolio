@@ -360,6 +360,67 @@
       ]
     },
     {
+      "slug": "pregnavie",
+      "title": "PregnaVie",
+      "category": "Lời thì thầm từ con — prenatal vitamin website",
+      "discipline": "UX/UI, Front-end",
+      "role": "UI/UX · Front-end development",
+      "team": "MHD Pharma",
+      "launch": "Live",
+      "recognition": [],
+      "url": "https://pregnavie.vn/",
+      "desc": "A soft-pink product site for a prenatal vitamin that turns nine months of pregnancy into a story told by the baby.",
+      "about": "PregnaVie Complete is a prenatal vitamin from Aora Health (Spain), distributed in Vietnam by MHD Pharma. The site has two jobs: explain the product clearly (25 micronutrients including Lutein and DHA, one Liqcaps capsule a day, no fishy taste) and give mothers a reason to come back. The answer is \"Lời thì thầm từ con\" (whispers from your baby): a month-by-month journey where each stage of pregnancy is a glassy 3D bubble with a short note from the baby, and an AR card in every box that mothers scan to hear their baby's voice for that month. I designed the UI and built the front end, keeping everything in one warm pink system with rounded type, soft gradients and product renders, and made every section work on a phone first.",
+      "palette": [
+        "#F9DCE6",
+        "#D1357E",
+        "#253A8E"
+      ],
+      "image": "images/pregnavie/cover.webp",
+      "gallery": [
+        "images/pregnavie/mockup-hero.webp",
+        "images/pregnavie/page-home.webp",
+        "images/pregnavie/page-product.webp",
+        "images/pregnavie/mockup-phones.webp",
+        "images/pregnavie/page-journey.webp",
+        "images/pregnavie/page-months.webp",
+        "images/pregnavie/mockup-pages.webp",
+        "images/pregnavie/page-qr.webp",
+        "images/pregnavie/page-faq.webp",
+        "images/pregnavie/page-footer.webp",
+        "images/pregnavie/mockup-products.webp"
+      ]
+    },
+    {
+      "slug": "medicorz",
+      "title": "Medicorz",
+      "category": "Glove sourcing — corporate website",
+      "discipline": "UX/UI, Web design",
+      "role": "UI/UX · Web design",
+      "team": "Medicorz Asia",
+      "launch": "Live",
+      "recognition": [],
+      "url": "https://medicorz.net/",
+      "desc": "A clean corporate site for a Singapore glove-sourcing company: big type, bright blue and real product photography.",
+      "about": "Medicorz Asia is a Singapore company that connects buyers with reliable glove manufacturers for medical, industrial and lab use. The site needed to feel trustworthy and international without a lot of content to work with. The design leans on a few strong moves: an oversized blue Medicorz wordmark in the hero, gloves as the hero image, a scrolling ticker band in the brand blue, large rounded photo tiles for the sectors they serve, a short careers pitch, and a contact page with the office address and a live map. The same layout stacks cleanly on mobile.",
+      "palette": [
+        "#F3F6FF",
+        "#0A5CFF",
+        "#5CCB6B"
+      ],
+      "image": "images/medicorz/cover.webp",
+      "gallery": [
+        "images/medicorz/mockup-hero.webp",
+        "images/medicorz/page-home.webp",
+        "images/medicorz/page-sectors.webp",
+        "images/medicorz/mockup-phones.webp",
+        "images/medicorz/page-join.webp",
+        "images/medicorz/page-contact.webp",
+        "images/medicorz/page-contact2.webp",
+        "images/medicorz/mockup-pages.webp"
+      ]
+    },
+    {
       "slug": "ke-hoi-sinh",
       "title": "Reawakened Man",
       "category": "Kẻ Hồi Sinh — Korean action",
