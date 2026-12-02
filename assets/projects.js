@@ -332,6 +332,40 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "optimai-website",
+    "title": "OptimAI Network Website",
+    "category": "AI & DePIN — website",
+    "discipline": "UX/UI, Web design",
+    "role": "UI/UX · Web design",
+    "team": "OptimAI Network",
+    "launch": "Live",
+    "recognition": [],
+    "url": "https://optimai.network/",
+    "desc": "The website for a decentralized AI network: one dark, lime-lit system across the home page, node app, search, agents and studio.",
+    "about": "The marketing site for OptimAI Network, a decentralized AI and data network where people run nodes to power AI agents. The site has to explain a lot (an L2 chain, a data network, nodes on every platform, a search engine, agents, a creative studio and a trading tool) without feeling like a whitepaper. It runs on one system: a near-black canvas, the lime-to-green gradient of the brand, glassy 3D renders of the OptimAI mark, rounded image tiles and bold editorial headlines. The home page moves from the promise (Your Data. Your Agent. Your Control.) to proof, with a live DePIN explorer map and real node counts, then to the stack behind it. Each product gets its own landing page in the same language, and every layout is built to work just as well on a phone.",
+    "palette": [
+      "#0A0A0A",
+      "#C6F432",
+      "#5BE584"
+    ],
+    "image": "images/optimai-website/cover.webp",
+    "gallery": [
+      "images/optimai-website/mockup-hero.webp",
+      "images/optimai-website/page-home.webp",
+      "images/optimai-website/page-explorer.webp",
+      "images/optimai-website/page-map.webp",
+      "images/optimai-website/page-stack.webp",
+      "images/optimai-website/mockup-phones.webp",
+      "images/optimai-website/page-nodes.webp",
+      "images/optimai-website/page-agents.webp",
+      "images/optimai-website/mockup-pages.webp",
+      "images/optimai-website/page-search.webp",
+      "images/optimai-website/page-studio.webp",
+      "images/optimai-website/page-vibe.webp",
+      "images/optimai-website/mockup-products.webp"
+    ]
+  },
+  {
     "slug": "ke-hoi-sinh",
     "title": "Reawakened Man",
     "category": "Kẻ Hồi Sinh — Korean action",
