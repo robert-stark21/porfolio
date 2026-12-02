@@ -476,6 +476,33 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "innotech",
+    "title": "Innotech Vietnam",
+    "category": "Innotech — fintech software company website",
+    "discipline": "UX/UI, Web design",
+    "role": "UI/UX design",
+    "team": "Innotech Vietnam",
+    "launch": "Corporate website",
+    "recognition": [],
+    "url": "",
+    "desc": "A corporate website for Innotech Vietnam, a fintech software outsourcing company, from the homepage to the contact page.",
+    "about": "Innotech Vietnam builds fintech and mobile software for banks and businesses in Vietnam, Japan, the US and Australia. The homepage opens on a full-width hero slider (\"Professional Fintech Development\"), then walks through the service offering, why companies choose Innotech, a \"How can we help?\" list of needs, company milestones, success stories like ACB Mobile Banking and Unifimoney, customer testimonials, client logos, the blog and Innotech's own products. The contact page pairs the core values with a project enquiry form, a world map of the five offices and the company details. The style is clean white and warm cream with Innotech's orange for buttons, icons and highlights, and every page has a mobile version.",
+    "palette": [
+      "#F15A2B",
+      "#1A1A1A",
+      "#FFF9F3"
+    ],
+    "image": "images/innotech/cover.webp",
+    "gallery": [
+      "images/innotech/mockup-hero.webp",
+      "images/innotech/fullpage-home.webp",
+      "images/innotech/mockup-phones.webp",
+      "images/innotech/fullpage-contact.webp",
+      "images/innotech/mockup-pages.webp",
+      "images/innotech/mockup-products.webp"
+    ]
+  },
+  {
     "slug": "ke-hoi-sinh",
     "title": "Reawakened Man",
     "category": "Kẻ Hồi Sinh — Korean action",
