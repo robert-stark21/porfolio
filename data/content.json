@@ -658,16 +658,21 @@
       "desc": "A landing page for Beetle Bot GenZ, AIOZ's last-mile delivery robot, in light and dark versions.",
       "about": "Beetle Bot GenZ is a delivery robot built by the AIOZ team for campuses, offices and hospitals, and it won first prize in its category at a Vietnamese startup competition covered by Thanh Niên. The landing page introduces the robot with a large product render and a bold headline, then walks through the mission, a product video, the AI features (self navigation, obstacle avoidance, face recognition, auto delivery, manual control, advertising), the remote control app, future models, the team, press references and a contact form. The style is clean and product-led: lots of white space, oversized geometric type, and a signature yellow that sweeps behind the robot. The file explores several hero robots and a full dark version of the page.",
       "palette": [
-        "#FDB913",
-        "#111111",
-        "#F2F2F2"
+        "#FFBC10",
+        "#000000",
+        "#EEEEEE"
       ],
       "image": "images/beetle-bot/cover.webp",
       "gallery": [
-        "images/beetle-bot/mockup-hero.webp",
+        "images/beetle-bot/bh-overview.webp",
+        "images/beetle-bot/motion.mp4",
         "images/beetle-bot/fullpage-home.webp",
-        "images/beetle-bot/mockup-pages.webp",
-        "images/beetle-bot/mockup-products.webp"
+        "images/beetle-bot/bh-colors.webp",
+        "images/beetle-bot/bh-type.webp",
+        "images/beetle-bot/bh-components.webp",
+        "images/beetle-bot/bh-device.webp",
+        "images/beetle-bot/bh-iso.webp",
+        "images/beetle-bot/bh-screens.webp"
       ]
     },
     {
@@ -683,15 +688,21 @@
       "desc": "In-app campaign screens for AXE on Tinder, teasing the short film \"Coincidence by Creation\" and turning a swipe into a real first date.",
       "about": "For the launch of its short film \"Coincidence by Creation\" (15.08.2021), AXE ran a branded experience inside Tinder. Sponsored swipe cards with AXE Apollo ask whether you like the film's chance-meeting moment, where two hands touch over the same book. Swiping right matches you with others who answered the same way and asks if you want to meet that person offline. The match screen suggests real first-date spots in Ho Chi Minh City (Phương Nam Book City, a café near Independence Palace, an art and wine workshop), and a closing screen confirms the date is set. The visuals carry AXE's mint green and teal textures, brush-stroke highlights and heavy italic type into a dark interface. The base Tinder interface comes from Atiqur Rahaman's community redesign kit; the AXE campaign screens are my work.",
       "palette": [
-        "#18D79A",
-        "#0F3B33",
-        "#1A1A1A"
+        "#11E19D",
+        "#FD1B60",
+        "#151515"
       ],
       "image": "images/axe-tinder/cover.webp",
       "gallery": [
-        "images/axe-tinder/mockup-hero.webp",
-        "images/axe-tinder/mockup-phones.webp",
-        "images/axe-tinder/mockup-match.webp"
+        "images/axe-tinder/bh-overview.webp",
+        "images/axe-tinder/motion.mp4",
+        "images/axe-tinder/bh-colors.webp",
+        "images/axe-tinder/bh-type.webp",
+        "images/axe-tinder/bh-components.webp",
+        "images/axe-tinder/bh-device.webp",
+        "images/axe-tinder/bh-phones.webp",
+        "images/axe-tinder/bh-iso.webp",
+        "images/axe-tinder/bh-screens.webp"
       ]
     },
     {
@@ -707,16 +718,21 @@
       "desc": "A web app that gives NFTs superpowers with AI: talking avatars, face swaps, AI art and AI music, plus a landing page for the Averse metaverse.",
       "about": "AIvatar lets people create a unique, intelligent, GPT-3 powered and interactive version of their digital assets. The app is organized around three tools. AI Art turns a chosen style or an uploaded sketch into artwork. AI Avatar covers talking faces, face swaps in images and video, and cosplay, where a character copies the moves from your video or camera. AI Music generates tracks with a playable result screen. The interface is a dark dashboard with a fixed sidebar, a motion-blurred night backdrop, rounded panels, electric blue actions and colourful 3D characters. A separate light landing page, Averse, introduces virtual MCs, photo animation and a train-to-earn program, and ends on a stage inviting people to create their own avatar.",
       "palette": [
-        "#3D6BFF",
-        "#12131A",
-        "#FFA41B"
+        "#3A71FE",
+        "#191D2E",
+        "#FFFFFF"
       ],
       "image": "images/aivatar/cover.webp",
       "gallery": [
-        "images/aivatar/mockup-hero.webp",
-        "images/aivatar/mockup-pages.webp",
-        "images/aivatar/mockup-products.webp",
-        "images/aivatar/fullpage-landing.webp"
+        "images/aivatar/bh-overview.webp",
+        "images/aivatar/motion.mp4",
+        "images/aivatar/fullpage-landing.webp",
+        "images/aivatar/bh-colors.webp",
+        "images/aivatar/bh-type.webp",
+        "images/aivatar/bh-components.webp",
+        "images/aivatar/bh-device.webp",
+        "images/aivatar/bh-iso.webp",
+        "images/aivatar/bh-screens.webp"
       ]
     },
     {
