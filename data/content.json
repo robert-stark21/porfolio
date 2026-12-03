@@ -651,6 +651,31 @@
       ]
     },
     {
+      "slug": "aivatar",
+      "title": "AIvatar",
+      "category": "AIvatar — AI platform for NFT avatars, art and music",
+      "discipline": "UX/UI, Web app",
+      "role": "UI/UX design",
+      "team": "AIvatar",
+      "launch": "Web app concept",
+      "recognition": [],
+      "url": "",
+      "desc": "A web app that gives NFTs superpowers with AI: talking avatars, face swaps, AI art and AI music, plus a landing page for the Averse metaverse.",
+      "about": "AIvatar lets people create a unique, intelligent, GPT-3 powered and interactive version of their digital assets. The app is organized around three tools. AI Art turns a chosen style or an uploaded sketch into artwork. AI Avatar covers talking faces, face swaps in images and video, and cosplay, where a character copies the moves from your video or camera. AI Music generates tracks with a playable result screen. The interface is a dark dashboard with a fixed sidebar, a motion-blurred night backdrop, rounded panels, electric blue actions and colourful 3D characters. A separate light landing page, Averse, introduces virtual MCs, photo animation and a train-to-earn program, and ends on a stage inviting people to create their own avatar.",
+      "palette": [
+        "#3D6BFF",
+        "#12131A",
+        "#FFA41B"
+      ],
+      "image": "images/aivatar/cover.webp",
+      "gallery": [
+        "images/aivatar/mockup-hero.webp",
+        "images/aivatar/mockup-pages.webp",
+        "images/aivatar/mockup-products.webp",
+        "images/aivatar/fullpage-landing.webp"
+      ]
+    },
+    {
       "slug": "ke-hoi-sinh",
       "title": "Reawakened Man",
       "category": "Kẻ Hồi Sinh — Korean action",
