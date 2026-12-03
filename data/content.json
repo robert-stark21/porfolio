@@ -537,16 +537,21 @@
       "desc": "A landing page for KingWork HRM Cloud Work+, a cloud HR platform for Vietnamese businesses, built on a small design system.",
       "about": "KingWork HRM Cloud Work+ brings employee records, timekeeping, payroll, leave and expense reports into one cloud platform for Vietnamese businesses. The landing page opens with the promise of managing a business in the 4.0 era, then lays out the five core features as icon cards, the benefits (simple to use, secure, cost-effective), client logos, a pricing calculator with a headcount slider, and a 30-day free trial form beside a help center. The look is clean and confident: bright KingWork blue on white, rounded diamond photo frames, line icons and generous spacing. The page was designed alongside a guideline covering colours, type and components.",
       "palette": [
-        "#0A84F0",
-        "#1F3BD6",
-        "#001E4D"
+        "#0688F5",
+        "#203CD8",
+        "#001D49"
       ],
       "image": "images/kingwork/cover.webp",
       "gallery": [
-        "images/kingwork/mockup-hero.webp",
+        "images/kingwork/bh-overview.webp",
+        "images/kingwork/motion.mp4",
         "images/kingwork/fullpage-home.webp",
-        "images/kingwork/mockup-pages.webp",
-        "images/kingwork/mockup-products.webp"
+        "images/kingwork/bh-colors.webp",
+        "images/kingwork/bh-type.webp",
+        "images/kingwork/bh-components.webp",
+        "images/kingwork/bh-device.webp",
+        "images/kingwork/bh-iso.webp",
+        "images/kingwork/bh-screens.webp"
       ]
     },
     {

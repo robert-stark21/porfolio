@@ -360,7 +360,7 @@
 
         <div class="proj__media" data-media>
           ${p.gallery.map((src, k) => isVid(src)
-            ? `<button type="button" class="shot shot--video" id="shot-${k}" data-zoom="${k}" aria-label="Play video ${k + 1} with sound"><video src="${src}" poster="${vidPoster(src)}" muted loop playsinline autoplay preload="metadata" width="1280" height="536"></video><span class="shot__play" aria-hidden="true">▶ Play with sound</span></button>`
+            ? `<button type="button" class="shot shot--video" id="shot-${k}" data-zoom="${k}" aria-label="${/motion/i.test(src) ? `Enlarge video ${k + 1}` : `Play video ${k + 1} with sound`}"><video src="${src}" poster="${vidPoster(src)}" muted loop playsinline autoplay preload="metadata" width="1280" height="536"></video>${/motion/i.test(src) ? "" : `<span class="shot__play" aria-hidden="true">▶ Play with sound</span>`}</button>`
             : `<button type="button" class="shot${isLong(src) ? " shot--long" : ""}" id="shot-${k}" data-zoom="${k}" aria-label="Enlarge image ${k + 1}"><img src="${src}" alt="${esc(p.title)}, image ${k + 1}" width="1600" height="1000"></button>`).join("")}
         </div>
         <h1 class="proj__title${p.title.length > 22 ? " proj__title--long" : ""}" id="projTitle" data-in><span>${esc(words.slice(0, half).join(" "))}</span>${words.length > 1 ? ` <span>${esc(words.slice(half).join(" "))}</span>` : ""}</h1>
