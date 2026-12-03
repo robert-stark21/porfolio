@@ -372,17 +372,22 @@
       "desc": "A soft-pink product site for a prenatal vitamin that turns nine months of pregnancy into a story told by the baby.",
       "about": "PregnaVie Complete is a prenatal vitamin from Aora Health (Spain), distributed in Vietnam by MHD Pharma. The site has two jobs: explain the product clearly (25 micronutrients including Lutein and DHA, one Liqcaps capsule a day, no fishy taste) and give mothers a reason to come back. The answer is \"Lời thì thầm từ con\" (whispers from your baby): a month-by-month journey where each stage of pregnancy is a glassy 3D bubble with a short note from the baby, and an AR card in every box that mothers scan to hear their baby's voice for that month. I designed the UI and built the front end, keeping everything in one warm pink system with rounded type, soft gradients and product renders, and made every section work on a phone first.",
       "palette": [
-        "#F9DCE6",
-        "#D1357E",
-        "#253A8E"
+        "#B82371",
+        "#F553A9",
+        "#1A2888"
       ],
       "image": "images/pregnavie/cover.webp",
       "gallery": [
-        "images/pregnavie/mockup-hero.webp",
+        "images/pregnavie/bh-overview.webp",
+        "images/pregnavie/motion.mp4",
         "images/pregnavie/fullpage-home.webp",
-        "images/pregnavie/mockup-phones.webp",
-        "images/pregnavie/mockup-pages.webp",
-        "images/pregnavie/mockup-products.webp"
+        "images/pregnavie/bh-colors.webp",
+        "images/pregnavie/bh-type.webp",
+        "images/pregnavie/bh-components.webp",
+        "images/pregnavie/bh-device.webp",
+        "images/pregnavie/bh-iso.webp",
+        "images/pregnavie/bh-screens.webp",
+        "images/pregnavie/bh-phones.webp"
       ]
     },
     {
@@ -398,17 +403,23 @@
       "desc": "A clean corporate site for a Singapore glove-sourcing company: big type, bright blue and real product photography.",
       "about": "Medicorz Asia is a Singapore company that connects buyers with reliable glove manufacturers for medical, industrial and lab use. The site needed to feel trustworthy and international without a lot of content to work with. The design leans on a few strong moves: an oversized blue Medicorz wordmark in the hero, gloves as the hero image, a scrolling ticker band in the brand blue, large rounded photo tiles for the sectors they serve, a short careers pitch, and a contact page with the office address and a live map. The same layout stacks cleanly on mobile.",
       "palette": [
-        "#F3F6FF",
-        "#0A5CFF",
-        "#5CCB6B"
+        "#0067FF",
+        "#0134FD",
+        "#61CE70"
       ],
       "image": "images/medicorz/cover.webp",
       "gallery": [
-        "images/medicorz/mockup-hero.webp",
+        "images/medicorz/bh-overview.webp",
+        "images/medicorz/motion.mp4",
         "images/medicorz/fullpage-home.webp",
-        "images/medicorz/mockup-phones.webp",
         "images/medicorz/fullpage-contact.webp",
-        "images/medicorz/mockup-pages.webp"
+        "images/medicorz/bh-colors.webp",
+        "images/medicorz/bh-type.webp",
+        "images/medicorz/bh-components.webp",
+        "images/medicorz/bh-device.webp",
+        "images/medicorz/bh-iso.webp",
+        "images/medicorz/bh-screens.webp",
+        "images/medicorz/bh-phones.webp"
       ]
     },
     {
@@ -424,22 +435,26 @@
       "desc": "A Tết campaign microsite for Knorr where families find traditional dishes, build their own Tết tray and save a shopping list.",
       "about": "\"Tinh tuý vị xuân, ấm nồng bếp mẹ\" is Knorr's Tết campaign about the dishes that make the New Year feel like home. The microsite turns it into something people can use while they plan the holiday: a campaign film up top, a recipe library of soups, braised dishes and snacks from all three regions that can be filtered by type, style and number of people, ready-made Tết trays like the \"Tân Niên An Yên\" combo, a tray builder, and a personal list that collects every dish so the ingredients can be saved or bought in one go. The look is deep Knorr green with an embossed pattern, cream paper, gold lettering and apricot and peach blossoms, with tall rounded recipe cards set like polaroids. I designed the desktop flow and a matching mobile version.",
       "palette": [
-        "#0F6B1E",
-        "#F6E9B2",
-        "#E2B23A"
+        "#3C8125",
+        "#1D6516",
+        "#F6E9B4"
       ],
       "image": "images/knorr-tet/cover.webp",
       "gallery": [
-        "images/knorr-tet/mockup-hero.webp",
+        "images/knorr-tet/bh-overview.webp",
+        "images/knorr-tet/motion.mp4",
         "images/knorr-tet/fullpage-home.webp",
-        "images/knorr-tet/mockup-phones.webp",
         "images/knorr-tet/fullpage-mon-tet.webp",
         "images/knorr-tet/fullpage-mam-tet.webp",
-        "images/knorr-tet/mockup-pages.webp",
         "images/knorr-tet/fullpage-danh-sach.webp",
         "images/knorr-tet/fullpage-chi-tiet.webp",
-        "images/knorr-tet/page-popup.webp",
-        "images/knorr-tet/mockup-products.webp"
+        "images/knorr-tet/bh-colors.webp",
+        "images/knorr-tet/bh-type.webp",
+        "images/knorr-tet/bh-components.webp",
+        "images/knorr-tet/bh-device.webp",
+        "images/knorr-tet/bh-iso.webp",
+        "images/knorr-tet/bh-screens.webp",
+        "images/knorr-tet/bh-phones.webp"
       ]
     },
     {
@@ -455,18 +470,23 @@
       "desc": "A bright landing page that invites kindergartens and primary schools to go digital with Kidsloop, from the offer to the pricing table.",
       "about": "Kidsloop is an education platform for kindergarten and primary schools. This landing page sells its school programme, \"Kidsloop đồng hành tái thiết & kiến tạo 200 trường\", to school owners. It opens on the shift from a chalkboard to an interactive screen, then gets straight to the offer (savings of up to 8 billion đồng and a free month), the four benefits for school owners, partners like Intel and Samsung, and a sign-up form. A separate pricing page compares three plans across platform features, accounts and content. The style is sky blue with soft clouds, rounded white cards, chunky yellow buttons and Kidsloop's 3D characters, and every page has a mobile and iPad version.",
       "palette": [
-        "#BFE5FB",
-        "#4A90D9",
-        "#FFC52E"
+        "#5FC5FF",
+        "#1E285F",
+        "#FED957"
       ],
       "image": "images/kidsloop/cover.webp",
       "gallery": [
-        "images/kidsloop/mockup-hero.webp",
+        "images/kidsloop/bh-overview.webp",
+        "images/kidsloop/motion.mp4",
         "images/kidsloop/fullpage-home.webp",
-        "images/kidsloop/mockup-phones.webp",
         "images/kidsloop/fullpage-pricing.webp",
-        "images/kidsloop/mockup-pages.webp",
-        "images/kidsloop/mockup-products.webp"
+        "images/kidsloop/bh-colors.webp",
+        "images/kidsloop/bh-type.webp",
+        "images/kidsloop/bh-components.webp",
+        "images/kidsloop/bh-device.webp",
+        "images/kidsloop/bh-iso.webp",
+        "images/kidsloop/bh-screens.webp",
+        "images/kidsloop/bh-phones.webp"
       ]
     },
     {
@@ -482,18 +502,23 @@
       "desc": "A corporate website for Innotech Vietnam, a fintech software outsourcing company, from the homepage to the contact page.",
       "about": "Innotech Vietnam builds fintech and mobile software for banks and businesses in Vietnam, Japan, the US and Australia. The homepage opens on a full-width hero slider (\"Professional Fintech Development\"), then walks through the service offering, why companies choose Innotech, a \"How can we help?\" list of needs, company milestones, success stories like ACB Mobile Banking and Unifimoney, customer testimonials, client logos, the blog and Innotech's own products. The contact page pairs the core values with a project enquiry form, a world map of the five offices and the company details. The style is clean white and warm cream with Innotech's orange for buttons, icons and highlights, and every page has a mobile version.",
       "palette": [
-        "#F15A2B",
-        "#1A1A1A",
-        "#FFF9F3"
+        "#F1592A",
+        "#0E0D13",
+        "#FFFBF6"
       ],
       "image": "images/innotech/cover.webp",
       "gallery": [
-        "images/innotech/mockup-hero.webp",
+        "images/innotech/bh-overview.webp",
+        "images/innotech/motion.mp4",
         "images/innotech/fullpage-home.webp",
-        "images/innotech/mockup-phones.webp",
         "images/innotech/fullpage-contact.webp",
-        "images/innotech/mockup-pages.webp",
-        "images/innotech/mockup-products.webp"
+        "images/innotech/bh-colors.webp",
+        "images/innotech/bh-type.webp",
+        "images/innotech/bh-components.webp",
+        "images/innotech/bh-device.webp",
+        "images/innotech/bh-iso.webp",
+        "images/innotech/bh-screens.webp",
+        "images/innotech/bh-phones.webp"
       ]
     },
     {
@@ -509,19 +534,24 @@
       "desc": "A website for Yến Lâm, a Vietnamese supplier of veneer and laminate for interior design, from the homepage to the product detail page.",
       "about": "Yến Lâm is a Ho Chi Minh City supplier of veneer and laminate, and the official Vietnam distributor of Formica's Perform laminate. The site speaks to interior designers and contractors. The homepage opens on a full-screen interior with an outlined YEN LAM wordmark, then moves through the three product lines (Veneer, Laminate and supporting products), best sellers, the brand story, hotel and resort projects that used Yến Lâm materials, an invitation to showcase your own project, and an Instagram feed. Inner pages cover the company story and values, a project gallery with a submit-your-project form, and a product page with specs, a sample request button and the projects that used it. The style is calm and editorial: an elegant serif for headings, lots of white space, warm wood photography and the logo's orange and green as accents.",
       "palette": [
-        "#E36A1A",
-        "#22A43A",
-        "#FBF5EF"
+        "#E46713",
+        "#FAE4CF",
+        "#111827"
       ],
       "image": "images/yen-lam/cover.webp",
       "gallery": [
-        "images/yen-lam/mockup-hero.webp",
+        "images/yen-lam/bh-overview.webp",
+        "images/yen-lam/motion.mp4",
         "images/yen-lam/fullpage-home.webp",
         "images/yen-lam/fullpage-about.webp",
-        "images/yen-lam/mockup-pages.webp",
         "images/yen-lam/fullpage-projects.webp",
         "images/yen-lam/fullpage-product.webp",
-        "images/yen-lam/mockup-products.webp"
+        "images/yen-lam/bh-colors.webp",
+        "images/yen-lam/bh-type.webp",
+        "images/yen-lam/bh-components.webp",
+        "images/yen-lam/bh-device.webp",
+        "images/yen-lam/bh-iso.webp",
+        "images/yen-lam/bh-screens.webp"
       ]
     },
     {
@@ -567,17 +597,22 @@
       "desc": "A campaign landing page for Unilever's U-Shop during Euro 2020, bringing Clear Men, Rexona Men and AXE together under one football promotion.",
       "about": "\"Bật khí chất của nhà vô địch\" (unleash the champion in you) was U-Shop's Euro 2020 promotion for Clear Men, Rexona Men and AXE, fronted by Cristiano Ronaldo and Mason Mount. The page opens on a stadium hero with both players and the three products on ice, then runs through a limited-time deal section (discount codes, combo gifts like a branded helmet and 30Shine vouchers, and a U-Shop order voucher), brand panels for each product line, year-round style deals, and a prediction challenge with prizes worth up to 300 million VND, ending with a five-step guide to enter. The look matches the campaign key visual: deep navy, electric blue glows, chrome headlines, shattered ice and red price tags, designed for both desktop and mobile.",
       "palette": [
-        "#1EA0FF",
-        "#0B2D6E",
-        "#E31E24"
+        "#052754",
+        "#0B9EFE",
+        "#E51F23"
       ],
       "image": "images/ushop-euro/cover.webp",
       "gallery": [
-        "images/ushop-euro/mockup-hero.webp",
+        "images/ushop-euro/bh-overview.webp",
+        "images/ushop-euro/motion.mp4",
         "images/ushop-euro/fullpage-home.webp",
-        "images/ushop-euro/mockup-phones.webp",
-        "images/ushop-euro/mockup-pages.webp",
-        "images/ushop-euro/mockup-products.webp"
+        "images/ushop-euro/bh-colors.webp",
+        "images/ushop-euro/bh-type.webp",
+        "images/ushop-euro/bh-components.webp",
+        "images/ushop-euro/bh-device.webp",
+        "images/ushop-euro/bh-iso.webp",
+        "images/ushop-euro/bh-screens.webp",
+        "images/ushop-euro/bh-phones.webp"
       ]
     },
     {
@@ -593,17 +628,21 @@
       "desc": "A promotion landing page for P/S oral care on Unilever's U-Shop, selling antibacterial combos of mouthwash, toothpaste and toothbrushes.",
       "about": "\"Giữ miệng sạch khuẩn, giữ mình sạch khỏe\" (keep your mouth germ-free, keep yourself healthy) pushed P/S's new Active Defense mouthwash and its 99.9% antibacterial claim through bundle deals. The page leads with the product family behind a red antibacterial shield, a 100K voucher and up to 27% off, then explains the offers, a free glass and straw gift for four combos, and four combo cards (Antibacterial, Green Tea, Family and Special) with sale prices and buy buttons, closing on the mouthwash range. The style is fresh and clinical: airy white and ice-blue backgrounds with water bubbles, P/S red for prices and calls to action, and teal and green frames that echo each product. It was designed for desktop and mobile.",
       "palette": [
-        "#E8333A",
-        "#2F7FC8",
-        "#2BB5A0"
+        "#FF0000",
+        "#1976D2",
+        "#00C8C8"
       ],
       "image": "images/ps-sach-khuan/cover.webp",
       "gallery": [
-        "images/ps-sach-khuan/mockup-hero.webp",
+        "images/ps-sach-khuan/bh-overview.webp",
+        "images/ps-sach-khuan/motion.mp4",
         "images/ps-sach-khuan/fullpage-home.webp",
-        "images/ps-sach-khuan/mockup-phones.webp",
-        "images/ps-sach-khuan/mockup-pages.webp",
-        "images/ps-sach-khuan/mockup-products.webp"
+        "images/ps-sach-khuan/bh-colors.webp",
+        "images/ps-sach-khuan/bh-components.webp",
+        "images/ps-sach-khuan/bh-device.webp",
+        "images/ps-sach-khuan/bh-iso.webp",
+        "images/ps-sach-khuan/bh-screens.webp",
+        "images/ps-sach-khuan/bh-phones.webp"
       ]
     },
     {
