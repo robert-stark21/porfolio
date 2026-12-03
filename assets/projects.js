@@ -633,6 +633,30 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "axe-tinder",
+    "title": "AXE x Tinder",
+    "category": "AXE × Tinder — Coincidence by Creation in-app campaign",
+    "discipline": "UX/UI, Mobile app",
+    "role": "UI/UX design (campaign screens)",
+    "team": "AXE Vietnam",
+    "launch": "August 2021",
+    "recognition": [],
+    "url": "",
+    "desc": "In-app campaign screens for AXE on Tinder, teasing the short film \"Coincidence by Creation\" and turning a swipe into a real first date.",
+    "about": "For the launch of its short film \"Coincidence by Creation\" (15.08.2021), AXE ran a branded experience inside Tinder. Sponsored swipe cards with AXE Apollo ask whether you like the film's chance-meeting moment, where two hands touch over the same book. Swiping right matches you with others who answered the same way and asks if you want to meet that person offline. The match screen suggests real first-date spots in Ho Chi Minh City (Phương Nam Book City, a café near Independence Palace, an art and wine workshop), and a closing screen confirms the date is set. The visuals carry AXE's mint green and teal textures, brush-stroke highlights and heavy italic type into a dark interface. The base Tinder interface comes from Atiqur Rahaman's community redesign kit; the AXE campaign screens are my work.",
+    "palette": [
+      "#18D79A",
+      "#0F3B33",
+      "#1A1A1A"
+    ],
+    "image": "images/axe-tinder/cover.webp",
+    "gallery": [
+      "images/axe-tinder/mockup-hero.webp",
+      "images/axe-tinder/mockup-phones.webp",
+      "images/axe-tinder/mockup-match.webp"
+    ]
+  },
+  {
     "slug": "ke-hoi-sinh",
     "title": "Reawakened Man",
     "category": "Kẻ Hồi Sinh — Korean action",
